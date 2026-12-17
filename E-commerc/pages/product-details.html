@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../E-commerce.css">
+ <link rel="shortcut icon" href="images/bag-shopping-solid.svg" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/products.css">
+ </head>
+ <body style="height: 100vh;
+ align-items: center;
+ 
+ grid-template-rows: auto 1fr auto;
+  display: grid;
+  ">
+   <header class="flex">
+  <div class="logo">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <p>SM</p>
+  </div>
+
+  <!-- زر يفتح القائمة -->
+  <button class="menu-toggle">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+  <div class="links">
+    <!-- زر إغلاق -->
+    <button class="close-menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <a href="./pages/cart.html" class="cart" style="position: relative;">
+      <i class="fa-solid fa-cart-shopping"></i>$0.00
+      <span class="products-number">2</span>
+    </a>
+    <a class="sign-in" href="">
+      <i class="fa-solid fa-right-to-bracket"></i>Sign in
+    </a>
+    <a class="register" href="">
+      <i class="fa-solid fa-person"></i>Register
+    </a>
+  </div>
+</header>
+<main class="flex">
+       <img width="40%" src="../t-shirts-HTML-CSS-Ecommerce-website/images/1.png" alt="">
+   <div class="product-details">
+    <div class="flex" style="justify-content: space-between;">
+      <h2>Product Title</h2>
+      <p class="price">14.99$</p>
+    </div>
+    <p class="description">
+      Lorem ipsum dolor sit,
+       amet consectetur adipisicing elit.
+        Impedit accusantium eum excepturi corporis,
+         ex perspiciatis molestias ipsa hic consectetur adipisci consequatur sequi unde eligendi maxime eveniet,
+       cumque sed suscipit alias.
+    </p>
+    <button class="flex add-to-cart">
+      <i class="fa-solid fa-cart-plus"></i>
+      Add to cart
+    </button>
+   </div>
+
+</main>
+<footer>
+    <p>Designed and Developed By<span>Siraj Masoud</span> © 2025.</p>
+  </footer>
+  <script src="../javascript/side-bar.js"></script>
+ </body>
+ </html>

@@ -1,0 +1,14 @@
+footer{
+    background-color: #000000bc;
+    color: white;
+    /* text-align: center; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    border-radius: 5px 5px 0px 0px;
+    
+}
+footer p span{
+    color: red;
+}

@@ -1,0 +1,50 @@
+
+/* body{
+background-color: #c9c8c846;
+
+} */
+header{
+    background-color: var(--footer-bg);
+    color: white;
+    height: 75px;
+&.logo:hover{
+    scale: 0.95;
+    cursor: pointer;
+}
+}
+
+  
+
+main.flex {
+  display: flex;
+  max-width: 800px;
+  margin: 2rem auto;   /* بيحطو بالنص أفقياً */
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    & .price{
+        font-weight: bold;
+        font-size: 1.22rem;
+        color: red;
+    }
+    & .product-details{
+        margin-inline: 1.1rem;
+        
+    }
+    & .description{
+        margin-block: 1.2rem;
+        line-height: 1.44rem;
+    }
+    & .add-to-cart{
+        background-color: blue;
+        color: white;
+        border-radius: 4px;
+        padding: 6px 8px;
+        font-size: 0.9rem;
+        gap: 0.33rem;
+    }
+
+}
+
+

@@ -1,0 +1,179 @@
+/* header.flex {
+  
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 10%;
+  padding-block: 1.2rem;
+
+  & .sign-in {
+    margin-inline: 1rem;
+  }
+  & .sign-in,
+  .register {
+    border: solid  var(--bodyFont) 1px;
+    padding: 0.44rem 1rem;
+    border-radius: 20px;
+    font-weight: 500;
+  }
+   & .sign-in:hover,
+  .register:hover {
+   background-color: var(--bodyFont);
+   color: var(--blue);
+  }
+  & .fa-solid{
+    margin-right: 0.5rem;
+  }
+    & .logo {
+      display: flex;
+      flex-direction: column;
+    }
+  & .logo .fa-solid{
+    font-size: 40px;
+  }
+ & .logo p{
+  font-size: 25px;
+ }
+ & .cart{
+  background-color:var(--bodyFont) ;
+  color: var(--blue);
+  font-size: 0.9rem;
+  padding: 9px 10px;
+  border-radius: 50px;
+ }
+ & .products-number{
+  position: absolute;
+  top: -5px;
+  right: 0;
+  background-color: red;
+  width: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: aliceblue;
+
+ }
+
+
+}
+ */
+header.flex {
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 10%;
+  padding-block: 1.2rem;
+  position: relative;
+}
+
+header.flex .sign-in {
+  margin-inline: 1rem;
+}
+
+header.flex .sign-in,
+header.flex .register {
+  border: solid var(--bodyFont) 1px;
+  padding: 0.44rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+header.flex .sign-in:hover,
+header.flex .register:hover {
+  background-color: var(--bodyFont);
+  color: var(--blue);
+}
+
+header.flex .fa-solid {
+  margin-right: 0.5rem;
+}
+
+header.flex .logo {
+  display: flex;
+  flex-direction: column;
+}
+
+header.flex .logo .fa-solid {
+  font-size: 40px;
+}
+
+header.flex .logo p {
+  font-size: 25px;
+}
+
+header.flex .cart {
+  background-color: var(--bodyFont);
+  color: var(--blue);
+  font-size: 0.9rem;
+  padding: 9px 10px;
+  border-radius: 50px;
+}
+
+header.flex .products-number {
+  position: absolute;
+  top: -5px;
+  right: 0;
+  background-color: red;
+  width: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: aliceblue;
+}
+
+/* زر المينيو */
+.menu-toggle {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--bodyFont);
+  cursor: pointer;
+  display: none; /* مخفي بالـ desktop */
+}
+
+/* -------- RESPONSIVE -------- */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  header.flex .links {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: -250px; /* مخفية برا الشاشة */
+    width: 250px;
+    height: 100%;
+    background: #1111119e;
+    padding: 2rem 1rem;
+    gap: 1rem;
+    transition: right 0.3s ease-in-out;
+  }
+
+  header.flex .links a {
+    color: white;
+    font-size: 1.1rem;
+  }
+
+  /* وقت تفتح */
+  header.flex .links.active {
+    right: 0;
+  }
+}
+.close-menu {
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  color: white;
+  cursor: pointer;
+  align-self: flex-end;
+  margin-bottom: 1.5rem;
+  display: none; /* desktop ما بيبين */
+}
+
+@media (max-width: 768px) {
+  .close-menu {
+    display: block; /* بيبين بالموبايل */
+  }
+}
+

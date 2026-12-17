@@ -1,0 +1,49 @@
+
+
+
+:root{
+    --bodyBG:#ffffffd4;
+    --bodyFont:#000000be;
+    --blue:#9fc5ef;
+    --footer-bg:#000000bc;
+}
+body{
+    background-color: var(--bodyBG);
+    color: var(--bodyFont);
+}
+.border {
+  border: solid 1px red;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+* {
+  padding: 0;
+  margin: 0;
+}
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+a,button{
+    all: unset;
+    display: inline-block;
+    transition: 0.1s;
+} 
+button:active,
+a:active{
+  scale: 0.9;
+}
+a:hover, button:hover{
+    cursor: pointer;
+}
+li{
+    list-style: none;
+}

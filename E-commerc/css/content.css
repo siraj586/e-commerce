@@ -1,0 +1,166 @@
+div.top-img{
+    position: relative;
+    background-image: url(../t-shirts-HTML-CSS-Ecommerce-website/images/bac.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+   
+}
+
+@media (width < 1000px) {
+    div.top-img{
+        background-position: left;
+    }
+}
+.life-style, .free-shopping{
+    font-size: 25px;
+}
+.men, .sale{
+    font-weight: 800;
+    margin-block: 10px;
+}
+.sale span{
+    color: red;
+}
+.content button{
+    background-color: #00000087;
+    color: white;
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 22px;
+    border-radius: 10px;
+}
+.content button:hover{
+    background-color: #000000d6;
+}
+section.content {
+    font-size: 2.3rem;
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    width: 90%;
+    max-width: 1200px;
+}
+
+.life-style, .free-shopping {
+    font-size: 25px;
+}
+
+.men, .sale {
+    font-weight: 800;
+    margin-block: 10px;
+}
+
+.sale span {
+    color: red;
+}
+
+.content button {
+    background-color: #00000087;
+    color: white;
+    padding: 10px 20px;
+    font-size: 22px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.content button:hover {
+    background-color: #000000d6;
+}
+
+/* Tablet sizes */
+@media (max-width: 1000px) {
+    section.content {
+        font-size: 1.8rem;
+        top: 50%;
+    }
+    
+    .life-style, .free-shopping {
+        font-size: 20px;
+    }
+}
+
+/* Mobile sizes */
+@media (max-width: 768px) {
+    section.content {
+        font-size: 1.5rem;
+        width: 95%;
+    }
+    
+    .life-style, .free-shopping {
+        font-size: 18px;
+    }
+    
+    .content button {
+        font-size: 18px;
+        padding: 8px 16px;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+    section.content {
+        font-size: 1.2rem;
+    }
+    
+    .men, .sale {
+        margin-block: 8px;
+    }
+    
+    .content button {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+}
+
+.recommended{
+    margin-bottom: 20px;
+}
+main{
+ background-color: #dad8d88d;
+ padding: 40px;
+}
+.product{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.description{
+    box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.281);
+    padding: 10px;
+    line-height: 19px;
+}
+.description h1{
+margin-bottom: 10px;
+}
+
+.card img{
+        box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.281);
+    border-radius: 5px 5px 0px 0px ;
+}
+.card{
+        transition: 0.2s;
+
+}
+.card:hover{
+scale: 1.01;
+}
+.add-to-cart{
+    background-color: #4a4afed9;
+    color: white;
+    padding-block: 8px;
+    padding-inline: 8px;
+    border-radius: 7px;
+}
+.add-to-cart:hover{
+    background-color: rgba(0, 0, 255, 0.799);
+}
+.price{
+    color: red;
+    font-weight: 900;
+}
